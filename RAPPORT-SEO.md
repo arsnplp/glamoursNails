@@ -67,7 +67,7 @@ Les pages légales font moins de 800 mots : c'est normal pour ce type de page, e
 - Mentions légales : forme juridique, numéro SIRET, nom du directeur ou de la directrice de publication, hébergeur (nom, adresse, téléphone).
 - Confidentialité : durée de conservation des journaux serveur, nom du ou de la responsable du traitement.
 - CGU : politique d'annulation du salon.
-- Liens Instagram, TikTok et Facebook : pointent encore vers les pages d'accueil des réseaux (adresses des comptes à fournir).
+- Liens TikTok et Facebook : pointent encore vers les pages d'accueil des réseaux (adresses des comptes à fournir).
 - Adresse e-mail `contact@glamour-nails.fr` : à confirmer (elle apparaît dans le site et les données structurées).
 - Logo : fournir le fichier source (SVG, AI ou PDF) pour un favicon vectoriel et un logo net en grand.
 
